@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>初体验二对一_双人陪伴初体验_真实初体验记录影像</title>
+<meta name="description" content="初体验二对一官方网站，专注双人陪伴式初体验视频内容，为创作者与企业搭建真实、温暖、高品质的内容生态，持续输出原创精品内容。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f97316'/%3E%3Ccircle cx='24' cy='32' r='10' fill='%23fff7ed'/%3E%3Ccircle cx='42' cy='32' r='10' fill='%23fed7aa'/%3E%3Cpath d='M36 32l6-9v18z' fill='%23c2410c'/%3E%3C/svg%3E">
+<style>
+:root{
+  --amber:#f97316;
+  --amber-deep:#c2410c;
+  --amber-soft:#fed7aa;
+  --cream:#fffaf2;
+  --cream-2:#fdf1e0;
+  --ink:#2b1c10;
+  --ink-2:#5a4433;
+  --line:#ecd9c2;
+  --shadow:0 14px 34px rgba(163,96,26,.12);
+  --radius:16px;
+  --head-h:112px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  background:var(--cream);
+  color:var(--ink);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+ul{list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- 吸顶区 ---------- */
+.sticky-shell{position:sticky;top:0;z-index:80}
+.notice-bar{
+  background:linear-gradient(90deg,#3a2515,#6b3d17 55%,#3a2515);
+  color:#ffe9cf;font-size:.82rem;letter-spacing:.02em;
+  padding:.42rem 0;
+}
+.notice-bar .wrap{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.notice-pill{
+  background:var(--amber);color:#3a1a04;font-weight:700;
+  border-radius:999px;padding:.05rem .6rem;font-size:.72rem;letter-spacing:.06em;
+}
+.notice-track{overflow:hidden;flex:1;min-width:200px;white-space:nowrap}
+.notice-track span{display:inline-block;animation:slide 26s linear infinite}
+.notice-track:hover span{animation-play-state:paused}
+@keyframes slide{0%{transform:translateX(0)}100%{transform:translateX(-52%)}}
+
+.site-head{background:rgba(255,250,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-inner{display:flex;align-items:center;gap:1.4rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.7rem;flex-shrink:0}
+.brand-mark{width:44px;height:44px;border-radius:13px;background:linear-gradient(140deg,var(--amber),var(--amber-deep));display:grid;place-items:center;box-shadow:0 6px 16px rgba(194,65,12,.28)}
+.brand-mark svg{width:26px;height:26px}
+.brand-txt strong{display:block;font-size:1.06rem;letter-spacing:.04em}
+.brand-txt small{display:block;font-size:.66rem;color:var(--ink-2);letter-spacing:.22em}
+.nav{display:flex;gap:1.15rem;margin-left:auto;font-size:.92rem}
+.nav a{position:relative;padding:.25rem 0;color:var(--ink-2);transition:color .2s}
+.nav a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--amber);transition:width .25s}
+.nav a:hover{color:var(--amber-deep)}
+.nav a:hover::after{width:100%}
+.head-tools{display:flex;align-items:center;gap:.55rem}
+.search-box{display:flex;align-items:center;gap:.4rem;background:var(--cream-2);border:1px solid var(--line);border-radius:999px;padding:.32rem .4rem .32rem .8rem}
+.search-box input{border:none;background:none;outline:none;width:150px;font-size:.86rem;color:var(--ink)}
+.search-box input::placeholder{color:#a98d74}
+.search-box button{background:var(--amber);color:#fff;border-radius:999px;padding:.24rem .68rem;font-size:.8rem;font-weight:600}
+.search-box button:hover{background:var(--amber-deep)}
+.btn-ghost{border:1px solid var(--amber);color:var(--amber-deep);border-radius:999px;padding:.4rem .9rem;font-size:.85rem;font-weight:600;transition:.2s}
+.btn-ghost:hover{background:var(--amber);color:#fff}
+.menu-toggle{display:none;font-size:1.5rem;line-height:1;color:var(--amber-deep);padding:.2rem .4rem}
+.search-hint{font-size:.78rem;color:var(--amber-deep);padding:.2rem .2rem .3rem;display:none}
+.search-hint.show{display:block}
+
+@media(max-width:960px){
+  .nav{position:absolute;top:100%;left:0;right:0;background:var(--cream);border-bottom:1px solid var(--line);flex-direction:column;gap:0;padding:.4rem 6vw 1rem;display:none;box-shadow:var(--shadow)}
+  .nav.open{display:flex}
+  .nav a{padding:.65rem 0;border-bottom:1px dashed var(--line)}
+  .menu-toggle{display:block}
+  .search-box input{width:96px}
+  .head-tools{margin-left:auto}
+}
+@media(max-width:640px){
+  .search-box{display:none}
+  .btn-ghost{padding:.34rem .7rem;font-size:.8rem}
+}
+
+/* ---------- 首屏 左文 右大图 + 数据条 ---------- */
+.hero{padding:2.6rem 0 1.4rem;position:relative;overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:auto -10% 30% auto;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(249,115,22,.14),transparent 68%);z-index:-1;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:2.6rem;align-items:center}
+.hero-tag{display:inline-flex;align-items:center;gap:.45rem;background:var(--cream-2);border:1px solid var(--line);color:var(--amber-deep);border-radius:999px;padding:.22rem .8rem;font-size:.78rem;letter-spacing:.08em;font-weight:600}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);line-height:1.2;letter-spacing:.01em;margin:.9rem 0 .8rem}
+.hero h1 em{font-style:normal;color:var(--amber-deep);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.34em;background:rgba(249,115,22,.24);z-index:-1;border-radius:4px}
+.hero-lead{color:var(--ink-2);font-size:1.02rem;max-width:34em}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.25rem 0 1.5rem}
+.btn-main{background:var(--amber);color:#fff;border-radius:999px;padding:.66rem 1.35rem;font-weight:700;font-size:.94rem;box-shadow:0 10px 22px rgba(249,115,22,.28);transition:.2s}
+.btn-main:hover{background:var(--amber-deep);transform:translateY(-1px)}
+.btn-line{border:1px solid var(--ink);color:var(--ink);border-radius:999px;padding:.66rem 1.3rem;font-weight:600;font-size:.94rem;transition:.2s}
+.btn-line:hover{background:var(--ink);color:var(--cream)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;border-top:1px dashed var(--line);padding-top:1.1rem}
+.stats b{display:block;font-size:1.5rem;color:var(--amber-deep);letter-spacing:.01em}
+.stats span{font-size:.78rem;color:var(--ink-2);letter-spacing:.05em}
+.hero-visual{position:relative}
+.hero-frame{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff;background:#fff}
+.hero-frame svg{width:100%;height:auto;aspect-ratio:4/3}
+.hero-chip{
+  position:absolute;left:-16px;bottom:24px;background:#fff;border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);border:1px solid var(--line);font-size:.8rem;color:var(--ink-2);line-height:1.5;max-width:220px;
+}
+.hero-chip b{display:block;color:var(--ink);font-size:.92rem}
+.hero-chip i{font-style:normal;color:var(--amber-deep);font-weight:700}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-chip{left:8px;bottom:8px;max-width:200px}
+}
+
+/* ---------- 通用 section ---------- */
+.section{padding:3rem 0}
+.section-soft{background:linear-gradient(180deg,var(--cream-2),var(--cream))}
+.section-dark{background:#2b1c10;color:#f7ead9}
+.section-dark .sec-sub{color:#caa987}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1.2rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);letter-spacing:.02em;line-height:1.3}
+.sec-head h2 .dot{color:var(--amber)}
+.sec-sub{color:var(--ink-2);font-size:.9rem;max-width:46em;margin-top:.4rem}
+.sec-link{color:var(--amber-deep);font-weight:700;font-size:.88rem;border-bottom:2px solid rgba(249,115,22,.3);padding-bottom:2px}
+.section-dark .sec-link{color:var(--amber-soft)}
+h3{font-size:1.06rem;line-height:1.45}
+
+/* ---------- 焦点 + 视频列表 ---------- */
+.focus-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:1.6rem}
+.focus-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s}
+.focus-card:hover{transform:translateY(-4px)}
+.focus-card .thumb{position:relative}
+.focus-card .thumb svg{width:100%;height:auto;aspect-ratio:16/9}
+.play-badge{position:absolute;left:14px;bottom:14px;background:rgba(43,28,16,.78);color:#fff;border-radius:999px;padding:.2rem .7rem;font-size:.72rem;letter-spacing:.06em;display:flex;align-items:center;gap:.35rem}
+.play-badge::before{content:"";border-left:8px solid #fff;border-top:5px solid transparent;border-bottom:5px solid transparent}
+.focus-body{padding:1.15rem 1.25rem 1.3rem}
+.tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0 .55rem}
+.tag{background:var(--cream-2);color:var(--amber-deep);border:1px solid var(--line);border-radius:999px;font-size:.72rem;padding:.08rem .6rem}
+.focus-body h3{font-size:1.2rem}
+.focus-body p{color:var(--ink-2);font-size:.9rem;margin-top:.45rem}
+.meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:.9rem;font-size:.78rem;color:#8a6f56;margin-top:.8rem}
+.act-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.9rem}
+.act{border:1px solid var(--line);border-radius:999px;padding:.24rem .72rem;font-size:.78rem;color:var(--ink-2);transition:.2s;background:#fff}
+.act:hover{border-color:var(--amber);color:var(--amber-deep)}
+.act.on{background:var(--amber);border-color:var(--amber);color:#fff}
+
+.vlist{display:flex;flex-direction:column;gap:.75rem}
+.vitem{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem 1rem;transition:.2s}
+.vitem:hover{border-color:var(--amber-soft);box-shadow:0 8px 20px rgba(163,96,26,.1);transform:translateX(3px)}
+.vitem-top{display:flex;justify-content:space-between;gap:.8rem;align-items:baseline}
+.vitem h3{font-size:.98rem}
+.vitem p{font-size:.84rem;color:var(--ink-2);margin-top:.3rem}
+.vitem .meta-row{margin-top:.45rem;font-size:.74rem}
+.vitem .act-row{margin-top:.55rem}
+.mini-num{font-size:.72rem;color:#b08a63;font-weight:700;letter-spacing:.1em}
+
+/* ---------- 专题 ---------- */
+.topic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.topic{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;display:flex;flex-direction:column;gap:.6rem;transition:.25s}
+.topic:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.topic .state{align-self:flex-start;font-size:.72rem;background:rgba(249,115,22,.13);color:var(--amber-deep);border-radius:999px;padding:.1rem .6rem;font-weight:700}
+.topic ul{display:flex;flex-direction:column;gap:.4rem;font-size:.85rem;color:var(--ink-2);border-top:1px dashed var(--line);padding-top:.6rem}
+.topic ul li::before{content:"▸";color:var(--amber);margin-right:.35rem;font-size:.8rem}
+
+/* ---------- 作者双列简介 ---------- */
+.author-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.author{display:flex;gap:.9rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.25s}
+.author:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.avatar{width:58px;height:58px;border-radius:16px;flex-shrink:0;display:grid;place-items:center;font-weight:800;color:#fff;font-size:1.15rem;letter-spacing:.02em}
+.a1{background:linear-gradient(140deg,#fb923c,#c2410c)}
+.a2{background:linear-gradient(140deg,#fbbf24,#b45309)}
+.a3{background:linear-gradient(140deg,#f472b6,#9d174d)}
+.a4{background:linear-gradient(140deg,#34d399,#065f46)}
+.a5{background:linear-gradient(140deg,#60a5fa,#1e40af)}
+.a6{background:linear-gradient(140deg,#a78bfa,#5b21b6)}
+.author-body{min-width:0}
+.author-body h3{font-size:.98rem;display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.author-body h3 span{font-size:.7rem;font-weight:600;background:var(--cream-2);border:1px solid var(--line);border-radius:999px;padding:.05rem .5rem;color:var(--amber-deep)}
+.author-body p{font-size:.82rem;color:var(--ink-2);margin-top:.35rem}
+.author-stats{display:flex;gap:.9rem;font-size:.74rem;color:#8a6f56;margin-top:.4rem}
+.author-stats b{color:var(--ink)}
+.author-more{margin-top:.45rem;font-size:.76rem;color:var(--amber-deep);font-weight:700}
+.section-dark .author{background:#3b2817;border-color:#543a22}
+.section-dark .author-body p{color:#d9c2a8}
+.section-dark .author-stats{color:#b79a7c}
+.section-dark .author-body h3 span{background:#543a22;border-color:#6b4a2c;color:var(--amber-soft)}
+.section-dark .author-more{color:var(--amber-soft)}
+
+/* ---------- 图文索引 ---------- */
+.index-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem}
+.ix{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:.25s}
+.ix:hover{box-shadow:var(--shadow)}
+.ix svg{width:100%;height:auto;aspect-ratio:16/9}
+.ix .ix-body{padding:.9rem 1rem 1.05rem}
+.ix h3{font-size:.96rem}
+.ix p{font-size:.82rem;color:var(--ink-2);margin-top:.3rem}
+
+/* ---------- 暖色主题下的评价卡 ---------- */
+.quote-band{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1rem}
+.quote{background:#fff;border-left:4px solid var(--amber);border-radius:0 14px 14px 0;padding:1rem 1.1rem;box-shadow:0 6px 18px rgba(163,96,26,.07)}
+.quote p{font-size:.9rem;color:var(--ink-2)}
+.quote footer{margin-top:.6rem;font-size:.78rem;color:#8a6f56;display:flex;justify-content:space-between;gap:.6rem}
+.quote footer b{color:var(--ink)}
+
+/* ---------- 数据榜单 ---------- */
+.rank-table{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);font-size:.88rem}
+.rank-table th,.rank-table td{padding:.7rem .8rem;text-align:left;border-bottom:1px solid var(--line)}
+.rank-table th{background:var(--cream-2);color:var(--ink-2);font-size:.78rem;letter-spacing:.08em;font-weight:700}
+.rank-table tr:last-child td{border-bottom:none}
+.rank-table td b{color:var(--amber-deep)}
+.rank-num{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:7px;background:var(--cream-2);font-weight:800;font-size:.76rem;color:var(--ink-2)}
+.rank-num.top{background:var(--amber);color:#fff}
+
+/* ---------- 动态 + FAQ ---------- */
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:2rem}
+.timeline{border-left:2px solid var(--line);padding-left:1.1rem;display:flex;flex-direction:column;gap:1rem}
+.tl-item{position:relative}
+.tl-item::before{content:"";position:absolute;left:-1.45rem;top:.5rem;width:10px;height:10px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 4px rgba(249,115,22,.16)}
+.tl-item time{font-size:.74rem;color:var(--amber-deep);font-weight:700;letter-spacing:.06em}
+.tl-item h3{font-size:.95rem;margin-top:.15rem}
+.tl-item p{font-size:.82rem;color:var(--ink-2);margin-top:.2rem}
+.faq details{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.6rem;overflow:hidden}
+.faq summary{cursor:pointer;padding:.8rem 1rem;font-size:.92rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.1rem;color:var(--amber);transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{padding:0 1rem .9rem;font-size:.85rem;color:var(--ink-2)}
+
+/* ---------- 联系投稿 ---------- */
+.cta-band{background:linear-gradient(120deg,#3a2515,#7a4419 60%,#3a2515);color:#ffeeda;border-radius:24px;padding:2rem;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.6rem;align-items:center}
+.cta-band h2{font-size:1.5rem;line-height:1.3}
+.cta-band p{font-size:.9rem;color:#e9cdaf;margin-top:.5rem}
+.cta-acts{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:flex-end}
+.cta-btn{background:var(--amber);color:#3a1a04;font-weight:700;border-radius:999px;padding:.6rem 1.2rem;font-size:.9rem;transition:.2s}
+.cta-btn:hover{background:var(--amber-soft)}
+.cta-btn.light{border:1px solid rgba(255,255,255,.4);color:#fff;background:none}
+.cta-btn.light:hover{background:rgba(255,255,255,.12)}
+@media(max-width:820px){
+  .two-col,.focus-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .cta-acts{justify-content:flex-start}
+}
+
+/* ---------- 页脚 ---------- */
+.site-foot{background:#231609;color:#d9c2a8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:1.6rem}
+.foot-brand .brand-txt strong{color:#fff}
+.foot-brand p{font-size:.84rem;color:#b79a7c;margin-top:.7rem;max-width:32em}
+.foot-col h3{font-size:.9rem;color:#fff;margin-bottom:.6rem;letter-spacing:.06em}
+.foot-col li{font-size:.82rem;margin-bottom:.4rem;color:#b79a7c}
+.foot-col a:hover{color:var(--amber-soft)}
+.foot-bottom{border-top:1px solid #3b2817;margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.76rem;color:#8f7458}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+
+/* ---------- 回到顶部 / Toast / 弹窗 ---------- */
+.to-top{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:var(--amber);color:#fff;display:grid;place-items:center;font-size:1.1rem;box-shadow:0 10px 22px rgba(194,65,12,.32);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--amber-deep)}
+.toast{position:fixed;left:50%;bottom:80px;transform:translate(-50%,14px);background:#2b1c10;color:#ffe9cf;padding:.55rem 1.1rem;border-radius:999px;font-size:.84rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{position:fixed;inset:0;background:rgba(43,28,16,.55);display:none;place-items:center;z-index:100;padding:1.2rem}
+.modal-mask.open{display:grid}
+.modal{background:var(--cream);border-radius:18px;max-width:480px;width:100%;padding:1.4rem;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto}
+.modal h3{font-size:1.1rem;margin-bottom:.5rem}
+.modal p{font-size:.88rem;color:var(--ink-2)}
+.modal .modal-acts{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.modal label{display:block;font-size:.8rem;color:var(--ink-2);margin:.6rem 0 .2rem}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.5rem .7rem;font-size:.88rem;font-family:inherit;background:#fff;outline:none}
+.modal input:focus,.modal textarea:focus{border-color:var(--amber)}
+.close-x{float:right;font-size:1.3rem;line-height:1;color:#a98d74;padding:.1rem .3rem}
+.close-x:hover{color:var(--amber-deep)}
+@media(max-width:600px){
+  :root{--head-h:150px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<!-- 公告条 + 页头 吸顶 -->
+<div class="sticky-shell">
+  <div class="notice-bar">
+    <div class="wrap">
+      <span class="notice-pill">官方发布</span>
+      <div class="notice-track">
+        <span>「二对一初体验」第 12 期上线，双主持陪伴首次探访城市陶艺工坊 ｜ 12 月创作者招募开启，首批报名截止 12 月 20 日 ｜ 企业动态：初体验二对一内容生态白皮书 2026 版发布 ｜ 冬季主题企划《第一次动手》专题已更新 3 条内容</span>
+        <span>「二对一初体验」第 12 期上线，双主持陪伴首次探访城市陶艺工坊 ｜ 12 月创作者招募开启，首批报名截止 12 月 20 日 ｜ 企业动态：初体验二对一内容生态白皮书 2026 版发布 ｜ 冬季主题企划《第一次动手》专题已更新 3 条内容</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="初体验二对一官方网站首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none"><circle cx="11" cy="16" r="6" fill="#fff7ed"/><circle cx="21" cy="16" r="6" fill="#fed7aa"/><path d="M18 16l4-6v12z" fill="#c2410c"/></svg>
+        </span>
+        <span class="brand-txt">
+          <strong>初体验二对一</strong>
+          <small>官方网站 · ORIGINAL</small>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰</button>
+      <nav class="nav" id="mainNav" aria-label="主导航">
+        <a href="#focus">焦点推荐</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#rank">口碑榜单</a>
+        <a href="#parse">内容解析</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search-box">
+          <input type="search" id="siteSearch" placeholder="搜索初体验视频…" aria-label="站内搜索">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="btn-ghost" type="button" id="submitBtn">投稿</button>
+      </div>
+    </div>
+    <div class="wrap"><div class="search-hint" id="searchHint"></div></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏：左文 右侧大图 + 数据条 -->
+  <section class="hero wrap" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div>
+        <span class="hero-tag">企业官方 · 双人陪伴初体验影像平台</span>
+        <h1 id="heroTitle">初体验二对一：<em>双人陪伴</em>式第一次记录</h1>
+        <p class="hero-lead">作为深耕初体验题材的品牌，初体验二对一以两位陪伴者、一位体验者的“二对一”结构，记录普通人在陌生领域第一次迈出的那一步。官方网站持续运营原创高清内容，为创作者与企业搭建真诚、温暖、可供长期陪伴的内容生态。</p>
+        <div class="hero-btns">
+          <a class="btn-main" href="#focus">观看本期主推</a>
+          <a class="btn-line" href="#creators">认识创作者</a>
+          <a class="btn-line" href="#topics">浏览专题企划</a>
+        </div>
+        <div class="stats">
+          <div><b>1,260+</b><span>原创视频作品</span></div>
+          <div><b>86 万</b><span>社区注册创作者</span></div>
+          <div><b>4.9 / 5</b><span>用户口碑评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-frame">
+          <svg viewBox="0 0 720 540" role="img" aria-label="两位陪伴者与一位体验者在陶艺工坊首次拉坯的画面">
+            <defs>
+              <linearGradient id="hSky" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffedd5"/><stop offset="1" stop-color="#fdba74"/>
+              </linearGradient>
+              <linearGradient id="hTable" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#c2410c"/><stop offset="1" stop-color="#7c2d12"/>
+              </linearGradient>
+            </defs>
+            <rect width="720" height="540" fill="url(#hSky)"/>
+            <circle cx="590" cy="110" r="70" fill="#fff7ed" opacity=".85"/>
+            <rect y="360" width="720" height="180" fill="#a16207" opacity=".25"/>
+            <rect x="80" y="352" width="560" height="26" rx="10" fill="url(#hTable)"/>
+            <ellipse cx="360" cy="352" rx="70" ry="16" fill="#fef3c7"/>
+            <path d="M300 352 q60 -80 120 0 q-20 40 -60 40 q-40 0 -60 -40z" fill="#e7cbaa"/>
+            <path d="M335 300 q25 -26 50 0" stroke="#b45309" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <!-- 左陪伴者 -->
+            <circle cx="180" cy="250" r="44" fill="#fbbf24"/>
+            <path d="M136 250 a44 44 0 0 1 88 0 q0 -66 -44 -66 q-44 0 -44 66z" fill="#78350f"/>
+            <rect x="140" y="292" width="80" height="66" rx="26" fill="#ea580c"/>
+            <!-- 右陪伴者 -->
+            <circle cx="540" cy="250" r="44" fill="#fca5a5"/>
+            <path d="M496 250 a44 44 0 0 1 88 0 q0 -66 -44 -66 q-44 0 -44 66z" fill="#3f2212"/>
+            <rect x="500" y="292" width="80" height="66" rx="26" fill="#9a3412"/>
+            <!-- 体验者 -->
+            <circle cx="360" cy="272" r="38" fill="#fde68a"/>
+            <path d="M322 272 a38 38 0 0 1 76 0 q0 -56 -38 -56 q-38 0 -38 56z" fill="#5b3a1a"/>
+            <rect x="326" y="306" width="68" height="54" rx="22" fill="#c2410c"/>
+            <text x="360" y="424" text-anchor="middle" font-size="22" fill="#7c2d12" font-family="sans-serif">第一次拉坯 · 二对一陪访</text>
+          </svg>
+        </div>
+        <div class="hero-chip">
+          <b>本期陪访 · 城市陶艺工坊</b>
+          两位陪伴者全程在场，<i>零剪辑</i>保留手抖与失败瞬间。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点推荐 + 热门视频列表 -->
+  <section class="section section-soft" id="focus" aria-labelledby="focusTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="focusTitle">焦点推荐 <span class="dot">·</span> 初体验二对一本期主推</h2>
+          <p class="sec-sub">一幅重点主视觉，配合十余条文字摘要。初体验二对一坚持正版高清呈现，让每一次“第一次”都被完整看见。</p>
+        </div>
+        <a class="sec-link" href="#topics">查看全部企划</a>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card">
+          <div class="thumb">
+            <svg viewBox="0 0 640 360" role="img" aria-label="陶艺工坊里体验者第一次拉坯，两位陪伴者在旁指导">
+              <rect width="640" height="360" fill="#fde8cf"/>
+              <rect y="240" width="640" height="120" fill="#b45309" opacity=".3"/>
+              <rect x="60" y="232" width="520" height="18" rx="8" fill="#7c2d12"/>
+              <ellipse cx="320" cy="232" rx="58" ry="13" fill="#fef3c7"/>
+              <path d="M270 232 q50 -66 100 0 q-16 32 -50 32 q-34 0 -50 -32z" fill="#e2c9a6"/>
+              <circle cx="150" cy="176" r="34" fill="#fbbf24"/><rect x="116" y="208" width="68" height="52" rx="22" fill="#ea580c"/>
+              <circle cx="490" cy="176" r="34" fill="#fca5a5"/><rect x="456" y="208" width="68" height="52" rx="22" fill="#9a3412"/>
+              <circle cx="320" cy="160" r="30" fill="#fde68a"/><rect x="290" y="186" width="60" height="46" rx="18" fill="#c2410c"/>
+              <circle cx="560" cy="66" r="40" fill="#fff7ed" opacity=".8"/>
+              <text x="320" y="326" text-anchor="middle" font-size="17" fill="#7c2d12" font-family="sans-serif">第 12 期 · 手抖也要自己完成</text>
+            </svg>
+            <span class="play-badge">高清正片 24:36</span>
+          </div>
+          <div class="focus-body">
+            <div class="tags">
+              <span class="tag">创作幕后</span><span class="tag">在地文化</span><span class="tag">治愈影像</span>
+            </div>
+            <h3>泥胎塌了三次，两位陪伴者按下暂停键：第一次拉坯的完整手部实录</h3>
+            <p>体验者阿荞从没碰过陶泥。本期初体验二对一保留三次塌胎、一次重拉、一次成功，两位陪伴者分别负责口令引导与材料补给，全程不替她动手，只在她想放弃时把机器重新推回中速。</p>
+            <div class="meta-row">
+              <span>作者：陶土与手</span><span>播放 42.8 万</span><span>点赞 <b class="like-num">6,214</b></span><span>收藏 <b class="fav-num">1,508</b></span>
+            </div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-count="6214">♡ 点赞</button>
+              <button class="act fav-btn" type="button">☆ 收藏</button>
+              <button class="act copy-btn" type="button" data-title="泥胎塌了三次，两位陪伴者按下暂停键">复制链接</button>
+              <button class="act share-btn" type="button">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="vitem">
+            <div class="vitem-top"><h3>第一次独自坐地铁去医院复诊</h3><span class="mini-num">01</span></div>
+            <p>两位陪伴者一个在出口等，一个在电话里念站名，体验者第一次完整走完换乘路线。</p>
+            <div class="meta-row"><span>城市探索</span><span>林晚秋</span><span>播放 28.6 万</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-count="3410">♡ 点赞</button>
+              <button class="act fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <div class="vitem-top"><h3>把房贷计算器摊在餐桌上，二对一算清家庭预算</h3><span class="mini-num">02</span></div>
+            <p>不是理财课，是三个普通人在厨房灯下第一次把自家账单算明白，两位陪伴者只提问不给答案。</p>
+            <div class="meta-row"><span>实用技巧</span><span>账本三兄弟</span><span>播放 21.4 万</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-count="2870">♡ 点赞</button>
+              <button class="act fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <div class="vitem-top"><h3>第一次给爸妈做一桌年夜饭，两个帮手全程打下手</h3><span class="mini-num">03</span></div>
+            <p>切到手指、糖色炒苦、鱼蒸过火，三道翻车菜最后仍端上桌，二对一的现场感全在厨房烟火里。</p>
+            <div class="meta-row"><span>美食烹饪</span><span>灶台边边</span><span>播放 66.2 万</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-count="9126">♡ 点赞</button>
+              <button class="act fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <div class="vitem-top"><h3>第一次上台发言，两位陪伴者在台下举牌</h3><span class="mini-num">04</span></div>
+            <p>职场新人第一次做季度汇报，两位陪伴者分别负责节奏提示与救场提问，全程保留忘词段落。</p>
+            <div class="meta-row"><span>职场日常</span><span>会议室边缘</span><span>播放 18.2 万</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-count="2240">♡ 点赞</button>
+              <button class="act fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <div class="vitem-top"><h3>第一次带老相机扫街，冲扫结果出来那一刻</h3><span class="mini-num">05</span></div>
+            <p>胶卷装反、过曝一卷、糊片一半。两位陪伴者用一台旧相机把初体验的笨拙全留下来。</p>
+            <div class="meta-row"><span>艺术美学</span><span>暗房星期三</span><span>播放 15.9 万</span></div>
+            <div class="act-row">
+              <button class="act like-btn" type="button" data-count="1830">♡ 点赞</button>
+              <button class="act fav-btn" type="button">☆ 收藏</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题企划 -->
+  <section class="section" id="topics" aria-labelledby="topicTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="topicTitle">专题企划 <span class="dot">·</span> 二对一陪伴式初体验命题</h2>
+          <p class="sec-sub">初体验二对一每季发起一次主题征集，创作者提交脚本、体验者提交愿望，平台组织两支拍摄小组同步记录。</p>
+        </div>
+        <a class="sec-link" href="#rank">查看口碑榜单</a>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="state">更新至 3 条 · 进行中</span>
+          <h3>冬季企划《第一次动手》</h3>
+          <p>聚焦动手类初体验：陶艺、木工、缝纫、修小家电。每期两位陪伴者由报名用户与本地匠人组成。</p>
+          <ul>
+            <li>第 12 期：泥胎塌了三次的拉坯实录</li>
+            <li>第 13 期：第一次独立换水龙头垫圈</li>
+            <li>第 14 期：缝纫机踩不出直线也没关系</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="state">已完结 · 6 条</span>
+          <h3>城市陌生站《下一站下车》</h3>
+          <p>体验者随机抽一个从没去过的地铁站，两位陪伴者不在同一车厢，通过语音完成第一次陌生片区探索。</p>
+          <ul>
+            <li>第 3 站：在老纺织厂门口吃一碗凉粉</li>
+            <li>第 5 站：跟着菜市场阿姨走到批发市场</li>
+            <li>终章：把六站的票根做成一本册子</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="state">预热 · 征集报名</span>
+          <h3>新人陪访计划《第一次被看见》</h3>
+          <p>面向从未出镜的普通用户，初体验二对一提供两位成熟陪伴者全程带拍，报名后由社区投票选择拍摄对象。</p>
+          <ul>
+            <li>报名入口已开放，12 月 20 日截止</li>
+            <li>入围者将获得完整拍摄与剪辑支持</li>
+            <li>首批成片预计次年 1 月上线</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="state">长期企划 · 季度更新</span>
+          <h3>家庭二对一《第一次一起做》</h3>
+          <p>把镜头交给普通家庭：父母与孩子各有一位陪伴者，三方共同完成一件从未合作过的小事。</p>
+          <ul>
+            <li>亲子共同修好一台旧收音机</li>
+            <li>父女第一次合炒一道外婆菜</li>
+            <li>三代人共写一封家书并朗读</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者矩阵（深色段） -->
+  <section class="section section-dark" id="creators" aria-labelledby="creatorTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="creatorTitle">创作者与陪伴者 <span class="dot">·</span> 初体验二对一的长期伙伴</h2>
+          <p class="sec-sub">他们来自不同行业，共同点是愿意在镜头前慢下来。点击姓名可查看完整档案与代表作品。</p>
+        </div>
+        <a class="sec-link" href="#faq">了解招募规则</a>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="avatar a1" aria-hidden="true">陶</div>
+          <div class="author-body">
+            <h3><span>擅长：手作记录</span><a href="#creators" class="author-open" data-name="陶土与手">陶土与手</a></h3>
+            <p>做陶十年，习惯把镜头放在拉坯机侧面。相信失败的手指印比成功作品更值得被记录，负责二对一陪访中的材料与节奏引导。</p>
+            <div class="author-stats"><span>作品 <b>146</b></span><span>粉丝 <b>32.4 万</b></span><span>口碑 <b>4.9</b></span></div>
+            <div class="author-more">作品档案与陪访日程 →</div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a2" aria-hidden="true">灶</div>
+          <div class="author-body">
+            <h3><span>擅长：厨房现场</span><a href="#creators" class="author-open" data-name="灶台边边">灶台边边</a></h3>
+            <p>家常菜博主，擅长在灶台前控制时间线。她说厨房最能暴露人的真实情绪，因此在二对一结构里专门负责“别急，火关小一点”的那一句。</p>
+            <div class="author-stats"><span>作品 <b>212</b></span><span>粉丝 <b>57.8 万</b></span><span>口碑 <b>4.8</b></span></div>
+            <div class="author-more">作品档案与陪访日程 →</div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a3" aria-hidden="true">晚</div>
+          <div class="author-body">
+            <h3><span>擅长：城市叙事</span><a href="#creators" class="author-open" data-name="林晚秋">林晚秋</a></h3>
+            <p>城市纪实创作者，跑了九年街巷。擅长把换乘路线、站台广播、巷口招牌变成叙事线，在初体验二对一里负责把控“什么时候不说话”。</p>
+            <div class="author-stats"><span>作品 <b>98</b></span><span>粉丝 <b>24.1 万</b></span><span>口碑 <b>4.9</b></span></div>
+            <div class="author-more">作品档案与陪访日程 →</div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a4" aria-hidden="true">账</div>
+          <div class="author-body">
+            <h3><span>擅长：实用技能</span><a href="#creators" class="author-open" data-name="账本三兄弟">账本三兄弟</a></h3>
+            <p>三人组合，一个做表、一个提问、一个记录。把家庭账本、报销单、合同条款讲成日常语言，是初体验二对一实用题材里最忙的一组陪伴者。</p>
+            <div class="author-stats"><span>作品 <b>174</b></span><span>粉丝 <b>41.6 万</b></span><span>口碑 <b>4.7</b></span></div>
+            <div class="author-more">作品档案与陪访日程 →</div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a5" aria-hidden="true">暗</div>
+          <div class="author-body">
+            <h3><span>擅长：胶片影像</span><a href="#creators" class="author-open" data-name="暗房星期三">暗房星期三</a></h3>
+            <p>坚持用胶片拍初体验，一年只发二十条。暗房显影的等待被她当作叙事的一部分，常驻初体验二对一的“慢更新”专栏。</p>
+            <div class="author-stats"><span>作品 <b>63</b></span><span>粉丝 <b>18.9 万</b></span><span>口碑 <b>4.9</b></span></div>
+            <div class="author-more">作品档案与陪访日程 →</div>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar a6" aria-hidden="true">会</div>
+          <div class="author-body">
+            <h3><span>擅长：职场观察</span><a href="#creators" class="author-open" data-name="会议室边缘">会议室边缘</a></h3>
+            <p>十年办公室经历，镜头永远放在会议桌一角。擅长捕捉第一次汇报、第一次谈薪里那种绷紧的肩膀，是初体验二对一职场线的固定陪伴者。</p>
+            <div class="author-stats"><span>作品 <b>131</b></span><span>粉丝 <b>29.7 万</b></span><span>口碑 <b>4.8</b></span></div>
+            <div class="author-more">作品档案与陪访日程 →</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容解析（关键词解析，800字以上） -->
+  <section class="section" id="parse" aria-labelledby="parseTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="parseTitle">内容解析 <span class="dot">·</span> 初体验二对一为什么坚持“两个人陪一个人”</h2>
+          <p class="sec-sub">这一节完整解释初体验二对一的选题逻辑、拍摄伦理与内容生态，也是我们对外最常被问到的问题。</p>
+        </div>
+      </div>
+      <div style="max-width:62em">
+        <h3>一、把“二对一”当成结构，而不是噱头</h3>
+        <p>初体验二对一这个名字，来自我们最早的一次拍摄试验。当时体验者第一次去攀岩馆，镜头前只有她一个人，于是全程她都在对着空气解释自己为什么紧张。后来我们加进两个人：一位懂这项活动的陪伴者，负责在她卡住时给一句具体的话；另一位只负责观察与记录，不插手。三个人在场，画面忽然有了呼吸感。这就是“二对一”的由来 — 两个人陪一个人，不是两个嘉宾加一个主持，而是两种功能：一个托底，一个见证。初体验二对一此后所有选题都围绕这个结构展开，从厨房到工坊，从地铁站到会议室，从未改变。作为一家持续运营的视频品牌官方网站，我们把这条结构写进内容规范，因为它决定镜头的道德：体验者永远是主角，陪伴者永远不许抢戏。</p>
+        <h3>二、选题标准：第一次，且足够具体</h3>
+        <p>初体验二对一的选题池里常年躺着几百个愿望，真正能拍出来的不到十分之一。我们的标准有三条：第一，这件事必须是体验者人生中的第一次，不能是熟练者的表演；第二，它必须足够具体，比如“第一次给爸妈做一桌年夜饭”就比“第一次做饭”可拍，因为它自带人物关系与时间压力；第三，它必须允许失败。在初体验二对一已经上线的 1,260 多条原创内容里，失败率超过六成，泥胎塌了、鱼蒸过火、汇报忘词、胶卷装反，这些都不是剪辑事故，而是内容的骨肉。我们相信真实比漂亮更有力量，所以官方网站的播放器默认不开启倍速推荐，也不做高光切片合集，观众看到的接近拍摄现场。正版、高清、不修饰，这是初体验二对一对品质的基本承诺。</p>
+        <h3>三、陪伴者的职责边界与拍摄伦理</h3>
+        <p>很多人以为二对一就是两个人围着体验者帮忙，其实恰恰相反。初体验二对一给陪伴者定了三条硬规矩：不替体验者完成关键动作，不在体验者情绪最高时抢话，不在事后剪辑里替体验者解释动机。陪伴者能做的只有三件事 — 提前踩点、过程提示、结束复盘。这条边界看似苛刻，却让内容生态长期健康：体验者不会因为被帮助而失去成就感，观众也不会因为被说教而失去代入感。我们同时要求所有涉及家庭、身体、财务的题材提前做书面沟通，涉及未成年人必须取得监护人同意。官方网站的每一支视频都保留素材备份与撤回通道，体验者可以在上线后 30 天内要求下架。这是初体验二对一作为企业对社会责任的自我约束，也是用户口碑能稳定在 4.9 分的原因之一。</p>
+        <h3>四、内容生态与创作者成长路径</h3>
+        <p>初体验二对一不是一个只看爆款的平台。我们更愿意把资源放在新人身上：新注册创作者提交脚本后，会由编辑部与三位成熟陪伴者共同评审，通过后进入“陪访池”，由平台承担拍摄与剪辑成本。过去两年，这个机制孵化了 40 多位年更不到 20 条的慢创作者，他们的粉丝未必最多，但互动最真诚。初体验二对一始终认为，内容生态的厚度来自多元：有手作、有厨房、有城市、有职场、有暗房，也有那些说不清归类的第一次。作为行业里垂直做初体验题材的官方网站，我们不敢说自己行业领先，但敢说每一步都原创、每一次上传都经过沟通、每一份下载授权都写清楚。未来初体验二对一还会开放比赛与投票，让社区决定下一季拍什么。我们希望这个品牌像一位守时的朋友，持续运营，持续陪伴，持续把镜头递给那些第一次鼓起勇气的人。这就是初体验二对一全部的方法论，也是我们愿意用十年去反复验证的一件事。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑榜单 -->
+  <section class="section section-soft" id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="rankTitle">口碑与热度榜单 <span class="dot">·</span> 社区共同投票的结果</h2>
+          <p class="sec-sub">榜单每周更新一次，数据来自播放、收藏、评论与投票，初体验二对一不做付费排名。</p>
+        </div>
+        <a class="sec-link" href="#authors-explain">作者名录说明</a>
+      </div>
+      <table class="rank-table">
+        <thead>
+          <tr><th>排名</th><th>内容标题</th><th>作者</th><th>口碑分</th><th>本周热度</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="rank-num top">1</span></td><td>泥胎塌了三次，两位陪伴者按下暂停键</td><td>陶土与手</td><td><b>4.9</b></td><td>42.8 万</td></tr>
+          <tr><td><span class="rank-num top">2</span></td><td>第一次给爸妈做一桌年夜饭</td><td>灶台边边</td><td><b>4.9</b></td><td>66.2 万</td></tr>
+          <tr><td><span class="rank-num top">3</span></td><td>第一次独自坐地铁去医院复诊</td><td>林晚秋</td><td><b>4.8</b></td><td>28.6 万</td></tr>
+          <tr><td><span class="rank-num">4</span></td><td>把房贷计算器摊在餐桌上</td><td>账本三兄弟</td><td><b>4.8</b></td><td>21.4 万</td></tr>
+          <tr><td><span class="rank-num">5</span></td><td>第一次上台发言，台下有人举牌</td><td>会议室边缘</td><td><b>4.7</b></td><td>18.2 万</td></tr>
+          <tr><td><span class="rank-num">6</span></td><td>第一次带老相机扫街，冲扫那天</td><td>暗房星期三</td><td><b>4.9</b></td><td>15.9 万</td></tr>
+          <tr><td><span class="rank-num">7</span></td><td>第一次独立换水龙头垫圈</td><td>陶土与手</td><td><b>4.6</b></td><td>13.5 万</td></tr>
+        </tbody>
+      </table>
+      <p class="sec-sub" style="margin-top:.8rem" id="authors-explain">热度为近七日播放量，口碑分由观众评分与完播率加权得出，初体验二对一保留对刷分行为的核查与撤回权。</p>
+    </div>
+  </section>
+
+  <!-- 图文索引 -->
+  <section class="section" aria-labelledby="ixTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="ixTitle">图文索引 <span class="dot">·</span> 文字摘要与少量缩略图</h2>
+          <p class="sec-sub">不是每条内容都值得一张大图。初体验二对一用文字索引承载更多真实的生活切面。</p>
+        </div>
+      </div>
+      <div class="index-grid">
+        <article class="ix">
+          <svg viewBox="0 0 480 270" role="img" aria-label="清晨厨房里一锅正在冒热气的白粥">
+            <rect width="480" height="270" fill="#fff3e0"/>
+            <rect y="190" width="480" height="80" fill="#f0c99a"/>
+            <ellipse cx="240" cy="190" rx="96" ry="22" fill="#c2410c" opacity=".55"/>
+            <path d="M180 190 q60 -70 120 0z" fill="#fde68a"/>
+            <path d="M232 120 q-16 -26 8 -48 M260 116 q-12 -22 10 -42" stroke="#f59e0b" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <circle cx="386" cy="66" r="34" fill="#fb923c" opacity=".45"/>
+            <text x="240" y="246" text-anchor="middle" font-size="15" fill="#7c2d12" font-family="sans-serif">第一次煮粥不糊底</text>
+          </svg>
+          <div class="ix-body">
+            <h3>第一次煮粥不糊底：火候、水量与搅拌的三段记录</h3>
+            <p>两位陪伴者只报时间与水量，不碰锅铲。体验者第四次才把粥煮到刚好挂勺。</p>
+          </div>
+        </article>
+        <article class="ix">
+          <svg viewBox="0 0 480 270" role="img" aria-label="夜晚地铁站台上一列正在进站的列车">
+            <rect width="480" height="270" fill="#2b1c10"/>
+            <rect y="176" width="480" height="94" fill="#3b2817"/>
+            <rect x="40" y="70" width="180" height="120" rx="10" fill="#f59e0b" opacity=".35"/>
+            <rect x="60" y="92" width="60" height="42" rx="6" fill="#fed7aa"/>
+            <rect x="140" y="92" width="60" height="42" rx="6" fill="#fed7aa"/>
+            <circle cx="380" cy="60" r="26" fill="#fde68a" opacity=".7"/>
+            <rect x="240" y="150" width="200" height="26" rx="13" fill="#7c2d12"/>
+            <text x="240" y="232" text-anchor="middle" font-size="15" fill="#fed7aa" font-family="sans-serif">第一次坐末班车回家</text>
+          </svg>
+          <div class="ix-body">
+            <h3>第一次坐末班车回家：车厢里的十句自言自语</h3>
+            <p>一位体验者、两位远程陪伴者。站台广播与报站声一并保留，没有配乐。</p>
+          </div>
+        </article>
+        <article class="ix">
+          <svg viewBox="0 0 480 270" role="img" aria-label="桌面上摊开的家庭账本与计算器">
+            <rect width="480" height="270" fill="#fdf6ea"/>
+            <rect x="60" y="60" width="200" height="150" rx="10" fill="#fff" stroke="#e0c9a8"/>
+            <rect x="80" y="84" width="160" height="10" rx="5" fill="#f0c99a"/>
+            <rect x="80" y="106" width="130" height="8" rx="4" fill="#f0c99a"/>
+            <rect x="80" y="126" width="150" height="8" rx="4" fill="#f0c99a"/>
+            <rect x="80" y="146" width="110" height="8" rx="4" fill="#f0c99a"/>
+            <rect x="286" y="88" width="130" height="112" rx="12" fill="#c2410c"/>
+            <rect x="300" y="104" width="102" height="34" rx="6" fill="#fde68a"/>
+            <rect x="300" y="148" width="92" height="10" rx="5" fill="#fed7aa"/>
+            <rect x="300" y="168" width="72" height="10" rx="5" fill="#fed7aa"/>
+            <text x="240" y="244" text-anchor="middle" font-size="15" fill="#7c2d12" font-family="sans-serif">第一次把账算明白</text>
+          </svg>
+          <div class="ix-body">
+            <h3>第一次把家庭账本算明白：三个人在厨房灯下对单</h3>
+            <p>没有理财课，只有两张工资条、一张房贷表，以及两位不断追问“这笔算不算”的陪伴者。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价 + 企业动态 + FAQ -->
+  <section class="section section-soft" aria-labelledby="voiceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <h2 id="voiceTitle">用户评价与企业动态 <span class="dot">·</span> 初体验二对一的社区回声</h2>
+          <p class="sec-sub">来自不同观众的短评与引用摘录，以及品牌近期动态。我们希望每一条反馈都被认真读完。</p>
+        </div>
+      </div>
+
+      <div class="quote-band" style="margin-bottom:2rem">
+        <blockquote class="quote">
+          <p>“看到泥胎第三次塌掉那一下，我居然松了口气。原来第一次做不好是完全正常的，被两个人陪着做不好也没关系。”</p>
+          <footer><b>观众 · 江小满</b><span>2026-11-24</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“作为体验者参加过一期拍摄，最大的感受是没有人逼我表现得像个熟练工。剪辑出来我自己都看哭了。”</p>
+          <footer><b>体验者 · 阿荞</b><span>2026-11-18</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“镜头稳、声音干净、没有罐头笑声。初体验二对一的官方出品确实值得信赖，尤其喜欢它不催你成功的态度。”</p>
+          <footer><b>观众 · 陈默</b><span>2026-11-11</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“建议多一些实用技能类，比如换垫圈那期，我照着视频自己在家修好了。”</p>
+          <footer><b>观众 · 老周</b><span>2026-11-06</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“两位陪伴者的分工很舒服，一个说话一个递工具，不抢镜，这点特别难得。”</p>
+          <footer><b>创作者 · 南瓜灯</b><span>2026-10-30</span></footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“唯一的意见是有些选题更新慢，但慢工出细活，我们等得起。”</p>
+          <footer><b>观众 · 鹿几</b><span>2026-10-22</span></footer>
+        </blockquote>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3 style="font-size:1.15rem;margin-bottom:.9rem">企业动态 · 官方发布</h3>
+          <div class="timeline">
+            <div class="tl-item">
+              <time>2026-11-28</time>
+              <h3>《初体验二对一内容生态白皮书 2026》发布</h3>
+              <p>完整披露陪访机制、拍摄伦理、创作者成长路径与年度内容数据。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-11-15</time>
+              <h3>12 月创作者招募开启</h3>
+              <p>面向手作、厨房、城市、职场四个方向，首批报名截止 12 月 20 日。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-10-31</time>
+              <h3>冬季企划《第一次动手》上线</h3>
+              <p>首条内容为拉坯实录，第二期换水龙头垫圈已进入后期。</p>
+            </div>
+            <div class="tl-item">
+              <time>2026-10-09</time>
+              <h3>官方网站高清播放器升级</h3>
+              <p>新增播放进度记忆与章节跳转，移动端首屏加载速度提升约三成。</p>
+            </div>
+          </div>
+        </div>
+        <div class="faq" id="faq">
+          <h3 style="font-size:1.15rem;margin-bottom:.9rem">常见问题 · 帮助中心</h3>
+          <details>
+            <summary>“二对一”具体指什么？</summary>
+            <p>两位陪伴者中，一位负责具体引导，一位负责全程记录，体验者始终是内容主角。初体验二对一的每支视频都按这个结构拍摄。</p>
+          </details>
+          <details>
+            <summary>我从未出镜，可以报名吗？</summary>
+            <p>可以。新人陪访计划专为首次出镜者设置，报名后由社区投票选出拍摄对象，平台承担拍摄与剪辑成本。</p>
+          </details>
+          <details>
+            <summary>内容可以下载或转载吗？</summary>
+            <p>官方网站提供正版授权通道，个人学习可申请高清下载，商业转载需另行取得书面授权。</p>
+          </details>
+          <details>
+            <summary>拍摄失败会重拍吗？</summary>
+            <p>多数情况下不会。初体验二对一保留真实失败过程，除非涉及隐私与安全，否则不重拍、不重剪辑。</p>
+          </details>
+          <details>
+            <summary>上线后想撤回视频怎么办？</summary>
+            <p>体验者可在上线 30 天内通过站内联系通道申请下架，我们会在核实后 48 小时内处理。</p>
+          </details>
+          <details>
+            <summary>如何参加季度比赛与投票？</summary>
+            <p>注册并完善创作者资料后，即可在专题页参与报名与投票，每季度公布一次结果。</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系投稿 -->
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把你的第一次，交给两个人陪</h2>
+          <p>投稿初体验二对一，或邀请我们到你的城市记录一次纯粹的初体验。合作、报名、建议都欢迎直接联系。</p>
+        </div>
+        <div class="cta-acts">
+          <button class="cta-btn" type="button" id="ctaSubmit">提交投稿</button>
+          <button class="cta-btn light" type="button" id="ctaShare">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none"><circle cx="11" cy="16" r="6" fill="#fff7ed"/><circle cx="21" cy="16" r="6" fill="#fed7aa"/><path d="M18 16l4-6v12z" fill="#c2410c"/></svg>
+          </span>
+          <span class="brand-txt">
+            <strong>初体验二对一</strong>
+            <small>官方网站 · ORIGINAL</small>
+          </span>
+        </div>
+        <p>初体验二对一官方网站｜专注双人陪伴式初体验影像的品牌｜持续运营原创高清内容｜为创作者与企业搭建值得信赖的内容生态。</p>
+      </div>
+      <div class="foot-col">
+        <h3>内容</h3>
+        <ul>
+          <li><a href="#focus">焦点推荐</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#rank">口碑榜单</a></li>
+          <li><a href="#parse">内容解析</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>社区</h3>
+        <ul>
+          <li><a href="#creators">创作者名录</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#ctaTitle">投稿入口</a></li>
+          <li><a href="#topics">报名与投票</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h3>联系</h3>
+        <ul>
+          <li>合作邮箱：hello@example.com</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+          <li>内容投诉：通过站内反馈通道</li>
+          <li>官方发布信息以本页公告为准</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 初体验二对一 版权所有 · 备案号：示例备案 12345678 号</span>
+      <span>官方网站 · 持续运营中 · 原创正版 · 高清品质</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 通用弹窗 -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close-x" id="modalClose" type="button" aria-label="关闭">×</button>
+    <h3 id="modalTitle">标题</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var menuToggle=document.getElementById('menuToggle');
+  var mainNav=document.getElementById('mainNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=960){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toastEl=document.getElementById('toast'),toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  // 搜索反馈
+  var searchInput=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var searchHint=document.getElementById('searchHint');
+  var searchData=['拉坯','年夜饭','地铁复诊','换水龙头','上台发言','胶卷扫街','家庭账本','煮粥','末班车'];
+  function doSearch(){
+    var q=(searchInput.value||'').trim();
+    if(!q){searchHint.textContent='请输入关键词，例如“拉坯”“年夜饭”“换水龙头”。';searchHint.classList.add('show');return;}
+    var hit=searchData.filter(function(k){return k.indexOf(q)>=0||q.indexOf(k)>=0;});
+    if(hit.length){
+      searchHint.textContent='找到 '+hit.length+' 个相关初体验条目：'+hit.join('、')+'。相关视频将在焦点推荐区优先展示。';
+    }else{
+      searchHint.textContent='暂未找到“'+q+'”相关条目，已为你记录搜索词，可作为下一期投稿选题。';
+    }
+    searchHint.classList.add('show');
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  // 点赞、收藏切换
+  document.addEventListener('click',function(e){
+    var like=e.target.closest('.like-btn');
+    if(like){
+      var base=parseInt(like.getAttribute('data-count')||'0',10);
+      var on=like.classList.toggle('on');
+      like.textContent=on?('♥ 已赞 '+(base+1)):('♡ 点赞');
+      var card=like.closest('article');
+      var num=card&&card.querySelector('.like-num');
+      if(num){num.textContent=on?(base+1):base;}
+      toast(on?'已点赞，感谢支持初体验二对一':'已取消点赞');
+      return;
+    }
+    var fav=e.target.closest('.fav-btn');
+    if(fav){
+      var favOn=fav.classList.toggle('on');
+      fav.textContent=favOn?'★ 已收藏':'☆ 收藏';
+      toast(favOn?'已加入收藏夹':'已取消收藏');
+      return;
+    }
+  });
+
+  // 复制链接
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.copy-btn');
+    if(!btn)return;
+    var title=btn.getAttribute('data-title')||'初体验二对一内容';
+    var link='https://example.com/初体验二对一/'+encodeURIComponent(title);
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动长按选择链接');});
+    }else{
+      toast('链接已生成：'+link);
+    }
+  });
+
+  // 分享提示
+  document.addEventListener('click',function(e){
+    var s=e.target.closest('.share-btn');
+    if(!s)return;
+    openModal('分享给朋友','<p>把这条初体验分享给需要一点勇气的人。可选择下面的渠道，或直接复制本页链接。</p><div class="modal-acts"><button class="act copy-btn" data-title="初体验二对一">复制链接</button><button class="act share-close" type="button">微信</button><button class="act share-close" type="button">微博</button><button class="act share-close" type="button">QQ</button></div>');
+  });
+  document.addEventListener('click',function(e){
+    if(e.target.closest('.share-close')){toast('已生成分享卡片，请前往对应应用粘贴');closeModal();}
+  });
+
+  // 投稿弹窗
+  function submitModal(){
+    openModal('投稿初体验二对一','<p>留下你的第一次。我们会认真读完每一条报名，并在 7 个工作日内回复。</p><label for="subName">昵称</label><input id="subName" type="text" placeholder="例如：江小满"><label for="subIdea">你想记录的第一次</label><textarea id="subIdea" rows="3" placeholder="例如：第一次独自坐末班车回家"></textarea><div class="modal-acts"><button class="cta-btn" type="button" id="subSend">提交报名</button><button class="act" type="button" data-close="1">稍后再说</button></div>');
+  }
+  document.getElementById('submitBtn').addEventListener('click',submitModal);
+  document.getElementById('ctaSubmit').addEventListener('click',submitModal);
+  document.addEventListener('click',function(e){
+    if(e.target.id==='subSend'){
+      var n=document.getElementById('subName'),i=document.getElementById('subIdea');
+      if(n&&!n.value.trim()){toast('请先填写昵称');n.focus();return;}
+      if(i&&!i.value.trim()){toast('请写一句你想记录的第一次');i.focus();return;}
+      toast('报名已提交，感谢参与初体验二对一');
+      closeModal();
+    }
+  });
+
+  // 分享本页 / 作者档案
+  document.getElementById('ctaShare').addEventListener('click',function(){
+    openModal('分享初体验二对一','<p>复制本页信息，邀请朋友一起看第一次的样子。</p><div class="modal-acts"><button class="act copy-btn" data-title="初体验二对一官方网站">复制链接</button><button class="act share-close" type="button">微信</button><button class="act share-close" type="button">微博</button></div>');
+  });
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('.author-open');
+    if(!a)return;
+    e.preventDefault();
+    var name=a.getAttribute('data-name');
+    openModal(name+' · 创作者档案','<p>'+name+' 是初体验二对一长期合作的陪伴者之一，擅长在体验者卡住时给出具体的一句提示，而不是替对方完成动作。</p><p style="margin-top:.6rem">代表作品与陪访日程可在专题企划中查看，报名合作请通过页脚邮箱联系。</p><div class="modal-acts"><button class="cta-btn share-close" type="button">关注TA</button><button class="act" type="button" data-close="1">关闭</button></div>');
+  });
+
+  // 举报/反馈按钮（页脚联系区点击）
+  document.querySelectorAll('.foot-col a[href="#faq"]').forEach(function(el){
+    el.addEventListener('click',function(){});
+  });
+
+  // 弹窗控制
+  var mask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalBody=document.getElementById('modalBody');
+  function openModal(title,html){
+    modalTitle.textContent=title;
+    modalBody.innerHTML=html;
+    mask.classList.add('open');
+  }
+  function closeModal(){mask.classList.remove('open');}
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('click',function(e){if(e.target.getAttribute&&e.target.getAttribute('data-close'))closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+                                  </html>
